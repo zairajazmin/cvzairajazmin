@@ -1,0 +1,131 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.contenedor-cv{
+  
+  display: flex;
+  width: 680px;
+  min-height: 900px;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 8 px;
+  overflow: hidden;
+}
+
+
+
+/* Columna izquierda */
+.columna-izquierda{
+  background-color: #1a4c7c;
+  color: white;
+  width: 45%;
+  padding: 30 px, 20 px;
+  display: flex;
+  flex-direction: column;
+
+}
+
+.columna-izquierda .foto{
+  width: 120px;
+  height: 120px;
+  background: gray url('zaira-foto.jpeg')center/cover no-repeat;
+  border-radius: 50%;
+  margin: 10% auto 15px;
+}
+
+
+.columna-izquierda .nombre{
+    text-align: center;
+    font-style: italic;
+    margin-bottom: 20 px;
+    
+}
+
+.columna-izquierda .carrera{
+    text-align: center;
+    font-style: italic;
+    margin-bottom: 20px;
+    
+}
+
+
+.columna-izquierda .Contacto{
+  margin-top: 20px;
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+  font-size: 1.1em;
+ margin-left: 5px; 
+  margin-right: 5px;
+}
+
+.columna-izquierda .Habilidades{
+    margin-left: 5px;
+    text-align: justify; 
+    margin-right: 5px;
+}
+
+
+
+.columna-izquierda p,.columna-izquierda li{
+  font-size: 0.9em;
+  margin-bottom: 6px;
+}
+
+.columna-izquierda .ul{
+  list-style-type: none;
+  justify-content: justify;
+}
+
+.columna-izquierda .Idiomas{
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+
+
+
+/* Columna derecha */
+.columna-derecha{
+padding: 30 px;
+width: 50%;
+height:900 px;
+}
+
+.columna-derecha h3{
+  color: #1a4c7c;
+  margin-bottom: 15 px;
+}
+
+.columna-derecha p{
+  color: #333;
+  font-size: 0.95em;
+  line-height: 1.6em;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+
+.columna-derecha .acerca{
+    margin-left: 5px;
+}
+
+
+
+.columna-derecha .experiencia{
+    margin-left: 5px;
+}
+
+.columna-derecha .educacion{
+    margin-left: 5px;
+}
